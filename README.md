@@ -5,9 +5,11 @@ This repo is curated to help you get hands-on with a variety of sensors, actuato
 
 ---
 
+<img src="https://files.pcbcupid.com/Documentation/Boards/glyph_c6/PCBCUPID_esp32c6-overview_result.avif" alt="PCBCUPID-GLYPH-C6" width="400"/>
+
 ## What's Inside
 
-### 📌 GPIO Testing (Board-specific)
+### GPIO Testing (Board-specific)
 
 Quick test codes to verify GPIO pins:
 
@@ -33,7 +35,7 @@ General purpose examples to help you explore core functionalities and peripheral
 
 ---
 
-### 🔌 basic_modules
+### basic_modules
 
 Examples for modules modules:
 
@@ -43,7 +45,7 @@ Examples for modules modules:
 
 ---
 
-### 🧪 basic_sensors
+### basic_sensors
 
 Demos using commonly available sensors:
 
@@ -56,33 +58,33 @@ Demos using commonly available sensors:
 
 ---
 
-### 📡 Wireless Communication
+### Wireless Communication
 
-#### 🔷 Zigbee
+#### Zigbee
 
 - `zigbee / arduino_zigbee_blink`
 
-#### 📶 WiFi
+#### WiFi
 
 - `wifi_client`  
 - `wifi_access_point`  
 - `local_webserver_to_server_control`
 
-#### 🟦 Bluetooth
+#### Bluetooth
 
 - `ble-server`
 - `ble-mouse`
 
 ---
 
-### 📺 Display
+### Display
 
 - `SH1106_OLED_DISPLAY`  
 - `SSD1306_OLED_DISPLAY`
 
 ---
 
-### 🎙️ G-SENSE (Sensor Boards)
+### G-SENSE (Sensor Boards)
 
 Modular sensor boards designed for plug-and-play with GLYPH:
 
@@ -94,7 +96,7 @@ Modular sensor boards designed for plug-and-play with GLYPH:
 
 ---
 
-### 🔧 GMOD Modules
+### GMOD Modules
 
 Hardware interface examples for plug-in GMOD modules:
 
@@ -105,7 +107,7 @@ Hardware interface examples for plug-in GMOD modules:
 
 ---
 
-## 🛠 Getting Started
+## Getting Started
 
 1. Clone or download this repo.
 2. Connect your GLYPH development board via USB.
